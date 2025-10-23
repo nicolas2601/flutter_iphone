@@ -1,0 +1,16 @@
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/detector_placas
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/lib/libfile_selector_linux_plugin.so
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin.json
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.json
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/nicolas/Documentos/flutter/detector_placas/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
